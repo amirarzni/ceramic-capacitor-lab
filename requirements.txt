@@ -1,0 +1,7 @@
+numpy
+scipy
+pyvista
+pyvistaqt
+qtpy
+PyQt5
+Pillow
